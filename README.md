@@ -1,0 +1,2 @@
+# hai-data
+repositori pertamaku
